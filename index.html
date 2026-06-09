@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./stayle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div class="glow-orb one"></div>
+<div class="glow-orb two"></div>
+<div class="glow-orb three"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="#" class="nav-logo">Asadbek<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about"><span data-lang="en" class="active">About</span><span data-lang="uz">Haqida</span></a></li>
+      <li><a href="#skills"><span data-lang="en" class="active">Skills</span><span data-lang="uz">Ko'nikmalar</span></a></li>
+      <li><a href="#values"><span data-lang="en" class="active">Values</span><span data-lang="uz">Qadriyatlar</span></a></li>
+      <li><a href="#contact"><span data-lang="en" class="active">Contact</span><span data-lang="uz">Aloqa</span></a></li>
+    </ul>
+  </div>
+  <div class="nav-controls">
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+      <span class="theme-btn-icon moon">🌙</span>
+      <span class="theme-btn-icon sun">☀️</span>
+    </button>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-switch="en">EN</button>
+      <button class="lang-btn" data-switch="uz">UZ</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-tag">
+      <span data-lang="en" class="active">Frontend Developer · Open to work</span>
+      <span data-lang="uz">Frontend Dasturchi · Ishga tayyor</span>
+    </div>
+    <h1 class="hero-name">
+      <span data-lang="en" class="active">Hi, I'm</span>
+      <span data-lang="uz">Salom, men</span><br>
+      <span class="accent-line" id="typed-name">Asadbek</span>
+    </h1>
+    <p class="hero-subtitle">
+      <span data-lang="en" class="active">I craft <strong>clean, responsive, and user-friendly</strong> web experiences — turning ideas into polished digital products with HTML, CSS, JavaScript &amp; Figma.</span>
+      <span data-lang="uz">Men <strong>toza, moslashuvchan va foydalanuvchiga qulay</strong> veb-tajribalar yarataman — g'oyalarni HTML, CSS, JavaScript va Figma yordamida sifatli raqamli mahsulotlarga aylantiraman.</span>
+    </p>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-primary">
+        <span data-lang="en" class="active">Explore my story →</span>
+        <span data-lang="uz">Mening hikoyam →</span>
+      </a>
+      <a href="#contact" class="btn btn-ghost">
+        <span data-lang="en" class="active">Let's connect</span>
+        <span data-lang="uz">Bog'lanaylik</span>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span data-lang="en" class="active">Scroll to explore</span>
+      <span data-lang="uz">Pastga aylantiring</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label reveal">
+      <span data-lang="en" class="active">About me</span>
+      <span data-lang="uz">Men haqimda</span>
+    </div>
+    <h2 class="section-title reveal">
+      <span data-lang="en" class="active">A developer who cares<br>about every pixel.</span>
+      <span data-lang="uz">Har bir pikselga<br>e'tibor beruvchi dasturchi.</span>
+    </h2>
+    <div class="about-grid reveal">
+      <div class="about-card full accent-border">
+        <p class="about-body">
+          <span data-lang="en" class="active">With <strong>1 year of hands-on experience</strong>, I've developed a deep passion for building web interfaces that are not just visually beautiful, but genuinely intuitive to use. I believe that great frontend work lives at the intersection of clean code and thoughtful design — and I chase that every single day.</span>
+          <span data-lang="uz"><strong>1 yillik amaliy tajribam</strong> bilan men nafaqat vizual jihatdan chiroyli, balki haqiqatan ham intuitiv foydalanish mumkin bo'lgan veb-interfeyslar yaratishga chuqur ishtiyoq bilan karashni o'rgandim. Ajoyib frontend ishi toza kod va o'ylangan dizayn kesishmasida joylashgan deb ishonaman — men har kuni shu yo'lni quvaman.</span>
+        </p>
+      </div>
+      <div class="about-card">
+        <p class="about-body">
+          <span data-lang="en" class="active">I'm a <strong>natural problem-solver</strong> who loves diving into challenges and emerging with elegant, well-structured solutions. Whether collaborating in a team or working independently, I bring dedication and attention to detail that makes a real difference in the final product.</span>
+          <span data-lang="uz">Men <strong>tabiiy muammolarni hal qiluvchi</strong> bo'lib, qiyinchiliklarga sho'ng'ish va elegantli, yaxshi tuzilgan yechimlar bilan chiqishni yaxshi ko'raman. Jamoa bilan yoki mustaqil ishlasam ham, yakuniy mahsulotda haqiqiy farq qiladigan fidokorlik va tafsilotlarga e'tiborni olib kelaman.</span>
+        </p>
+      </div>
+      <div class="about-card">
+        <p class="about-body">
+          <span data-lang="en" class="active">My goal is to grow into a <strong>complete frontend engineer</strong> — someone who bridges design and engineering seamlessly. Currently leveling up with <strong>React</strong>, I'm committed to continuous learning and staying sharp in a fast-evolving industry.</span>
+          <span data-lang="uz">Mening maqsadim — dizayn va muhandislikni muammosiz birlashtiradigan <strong>to'liq frontend muhandisiga</strong> aylanish. Hozirda <strong>React</strong> bilan malakamni oshirmoqdaman va tezkor rivojlanayotgan sohada doimiy o'rganishga sodiqman.</span>
+        </p>
+      </div>
+      <div class="about-card">
+        <span class="stat-num">1+</span>
+        <p class="stat-lbl">
+          <span data-lang="en" class="active">Year of experience</span>
+          <span data-lang="uz">Yillik tajriba</span>
+        </p>
+      </div>
+      <div class="about-card">
+        <span class="stat-num">∞</span>
+        <p class="stat-lbl">
+          <span data-lang="en" class="active">Curiosity for learning</span>
+          <span data-lang="uz">O'rganishga qiziqish</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label reveal">
+      <span data-lang="en" class="active">Tech stack</span>
+      <span data-lang="uz">Texnologiyalar</span>
+    </div>
+    <h2 class="section-title reveal">
+      <span data-lang="en" class="active">Tools I work with.</span>
+      <span data-lang="uz">Men ishlatadigan vositalar.</span>
+    </h2>
+    <div class="skills-grid reveal">
+      <div class="skill-card" style="--skill-color:#e34c26">
+        <span class="skill-icon"><svg viewBox="0 0 24 24" fill="#e34c26"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg></span>
+        <div><div class="skill-name">HTML5</div><div class="skill-level"><span data-lang="en" class="active">Proficient</span><span data-lang="uz">Bilimdon</span></div></div>
+      </div>
+      <div class="skill-card" style="--skill-color:#264de4">
+        <span class="skill-icon"><svg viewBox="0 0 24 24" fill="#264de4"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg></span>
+        <div><div class="skill-name">CSS3</div><div class="skill-level"><span data-lang="en" class="active">Proficient</span><span data-lang="uz">Bilimdon</span></div></div>
+      </div>
+      <div class="skill-card" style="--skill-color:#e8b400">
+        <span class="skill-icon"><svg viewBox="0 0 24 24" fill="#e8b400"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg></span>
+        <div><div class="skill-name">JavaScript</div><div class="skill-level"><span data-lang="en" class="active">Proficient</span><span data-lang="uz">Bilimdon</span></div></div>
+      </div>
+      <div class="skill-card" style="--skill-color:#6e8af7">
+        <span class="skill-icon"><svg viewBox="0 0 24 24" fill="currentColor" style="color:#6e8af7"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+        <div><div class="skill-name">GitHub</div><div class="skill-level"><span data-lang="en" class="active">Proficient</span><span data-lang="uz">Bilimdon</span></div></div>
+      </div>
+      <div class="skill-card" style="--skill-color:#a259ff">
+        <span class="skill-icon"><svg viewBox="0 0 24 24" fill="#a259ff"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.019 3.019 3.019h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 10.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117v-6.038H8.148zm-4.587 8.019c0-2.476 2.014-4.49 4.49-4.49s4.49 2.014 4.49 4.49-2.014 4.49-4.49 4.49-4.49-2.014-4.49-4.49zm1.471 0c0 1.665 1.355 3.019 3.019 3.019s3.019-1.355 3.019-3.019-1.354-3.019-3.019-3.019-3.019 1.354-3.019 3.019zm15.864-4.49c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49-4.49-2.014-4.49-4.49 2.013-4.49 4.49-4.49zm0 1.471c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019 3.019-1.355 3.019-3.019-1.355-3.019-3.019-3.019z"/></svg></span>
+        <div><div class="skill-name">Figma</div><div class="skill-level"><span data-lang="en" class="active">Proficient</span><span data-lang="uz">Bilimdon</span></div></div>
+      </div>
+    </div>
+    <div class="learning-badge reveal">
+      <div class="dot"></div>
+      <span data-lang="en" class="active">Currently mastering — <strong style="color:var(--text);margin-left:4px;">React.js</strong></span>
+      <span data-lang="uz">Hozirda o'rganmoqda — <strong style="color:var(--text);margin-left:4px;">React.js</strong></span>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section id="values">
+    <div class="section-label reveal">
+      <span data-lang="en" class="active">What drives me</span>
+      <span data-lang="uz">Meni nima ilhomlantiradi</span>
+    </div>
+    <h2 class="section-title reveal">
+      <span data-lang="en" class="active">My core strengths.</span>
+      <span data-lang="uz">Asosiy kuchli tomonlarim.</span>
+    </h2>
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <span class="value-icon">🧩</span>
+        <div class="value-title"><span data-lang="en" class="active">Problem Solving</span><span data-lang="uz">Muammolarni hal qilish</span></div>
+        <p class="value-desc"><span data-lang="en" class="active">I enjoy breaking down complex UI challenges into elegant, maintainable solutions that work beautifully across devices.</span><span data-lang="uz">Murakkab UI muammolarini qurilmalar bo'ylab mukammal ishlaydigan elegantli va saqlanadigan yechimlarga ajratishdan zavqlanaman.</span></p>
+      </div>
+      <div class="value-card reveal" style="transition-delay:0.1s">
+        <span class="value-icon">📐</span>
+        <div class="value-title"><span data-lang="en" class="active">Design Precision</span><span data-lang="uz">Dizayn aniqligi</span></div>
+        <p class="value-desc"><span data-lang="en" class="active">With Figma in my toolkit, I collaborate closely with designers and ensure pixel-perfect implementation every time.</span><span data-lang="uz">Figma yordamida dizaynerlar bilan yaqin hamkorlik qilaman va har safar pikselga aniq amalga oshirilishini ta'minlayman.</span></p>
+      </div>
+      <div class="value-card reveal" style="transition-delay:0.2s">
+        <span class="value-icon">🚀</span>
+        <div class="value-title"><span data-lang="en" class="active">Continuous Growth</span><span data-lang="uz">Doimiy o'sish</span></div>
+        <p class="value-desc"><span data-lang="en" class="active">I'm committed to learning new technologies and improving my skills daily — currently leveling up with React.</span><span data-lang="uz">Har kuni yangi texnologiyalarni o'rganishga va ko'nikmalarimni oshirishga sodiqman — hozirda React bilan malakamni oshirmoqdaman.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="cta-section reveal">
+      <div class="cta-inner">
+        <div class="section-label" style="justify-content:center; margin-bottom:1.2rem;">
+          <span data-lang="en" class="active">Get in touch</span>
+          <span data-lang="uz">Murojaat qiling</span>
+        </div>
+        <h2 class="cta-title">
+          <span data-lang="en" class="active">Ready to build something<br>great together?</span>
+          <span data-lang="uz">Birga ajoyib narsa<br>yaratishga tayyormisiz?</span>
+        </h2>
+        <p class="cta-sub">
+          <span data-lang="en" class="active">I'm open to freelance projects, full-time roles, and exciting collaborations.<br>Let's make something worth remembering.</span>
+          <span data-lang="uz">Men frilanserlik loyihalari, to'liq ish vaqti va qiziqarli hamkorlikka ochiqman.<br>Esda qolarli narsa yarataylik.</span>
+        </p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="mailto:atamirzayevasadbek90@gmail.com" class="btn btn-primary">
+            <span data-lang="en" class="active">Say hello →</span>
+            <span data-lang="uz">Salom ayting →</span>
+          </a>
+          <a href="https://final-js-project.netlify.app/" class="btn btn-ghost">
+            <span data-lang="en" class="active">View portfolio</span>
+            <span data-lang="uz">Portfolioni ko'rish</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    <span data-lang="en" class="active">Designed &amp; built by <strong style="color:var(--text)">Asadbek</strong> · Frontend Developer · 2026</span>
+    <span data-lang="uz">Dizayn va ishlab chiqaruvchi <strong style="color:var(--text)">Asadbek</strong> · Frontend Dasturchi · 2026</span>
+  </p>
+</footer>
+<script src="./app.js"></script>
+</body>
+</html>
